@@ -1,0 +1,53 @@
+.header {
+  background: #3474a4;
+  height: 50px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header a {
+  text-decoration: none;
+}
+.logo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.logo img {
+  border: 1px solid #000;
+  border-radius: 50%;
+  width: 25px;
+  height: 25px;
+  margin-left: 20px;
+  margin-right: 10px;
+}
+.logo span {
+  font-size: 20px;
+  color: #cacbcc;
+}
+
+.menu ul {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.menu ul li {
+  margin-left: 20px;
+  color: white;
+}
+
+.menu ul li:nth-child(2) {
+  margin-right: 20px;
+}
+
+.menu ul li a {
+  color: white;
+}
+.menu ul li a {
+  text-decoration: none;
+}
+.menu ul li a .active {
+  color: gray;
+}

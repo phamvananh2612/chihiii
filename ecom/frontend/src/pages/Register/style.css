@@ -1,0 +1,58 @@
+@import url("https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@100;200;300;400;500;600;700;800;900&display=swap");
+
+body {
+  font-family: "Be Vietnam Pro", sans-serif;
+}
+
+.box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 5vh;
+}
+
+.wrap {
+  color: #011f3d;
+  display: flex;
+  flex-direction: column;
+  width: 40vw;
+  min-height: 50vh;
+  border-radius: 15px;
+  justify-content: center;
+  padding: 10px 20px;
+
+  box-shadow: 0 4px 8px rgba(255, 255, 255, 0.2);
+  background: rgba(202, 203, 204, 0.3);
+  backdrop-filter: blur(10px);
+}
+
+.inner-header {
+  width: 100%;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.inner-body {
+  width: 100%;
+}
+
+.custom-btn {
+  background-color: #011f3d !important;
+  border-color: #011f3d !important;
+  font-weight: 500;
+}
+
+.custom-btn:hover {
+  background-color: #042342 !important;
+  border-color: #042342 !important;
+}
+
+.ant-col {
+  margin-top: -5px;
+  margin-bottom: -5px;
+}
+
+.button {
+  display: flex;
+  justify-content: center;
+}
